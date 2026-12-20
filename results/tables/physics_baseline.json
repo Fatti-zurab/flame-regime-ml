@@ -1,0 +1,111 @@
+{
+  "formula": "critical_SL = 21.30 + 10.04*Le -12.99*is_CO2   (in-sample R^2 = 0.855 on 8 training blocks)",
+  "intercept": 21.303541540251725,
+  "coef": {
+    "Le": 10.03898449140356,
+    "is_CO2": -12.993039562433015
+  },
+  "r2_train_blocks": 0.8554919614867227,
+  "train_blocks": [
+    {
+      "Le": 1.489,
+      "is_CO2": 1,
+      "crit": 22.5
+    },
+    {
+      "Le": 0.78,
+      "is_CO2": 1,
+      "crit": 12.5
+    },
+    {
+      "Le": 1.858,
+      "is_CO2": 0,
+      "crit": 40.0
+    },
+    {
+      "Le": 1.035,
+      "is_CO2": 0,
+      "crit": 25.0
+    },
+    {
+      "Le": 0.755,
+      "is_CO2": 1,
+      "crit": 17.5
+    },
+    {
+      "Le": 0.886,
+      "is_CO2": 1,
+      "crit": 20.0
+    },
+    {
+      "Le": 0.962,
+      "is_CO2": 0,
+      "crit": 32.5
+    },
+    {
+      "Le": 1.105,
+      "is_CO2": 0,
+      "crit": 37.5
+    }
+  ],
+  "test_block_predictions": [
+    {
+      "fuel": "C2H4",
+      "diluent": "CO2",
+      "phi": 0.8,
+      "Le": 1.05,
+      "n": 8,
+      "critical_SL_exp": 22.5,
+      "critical_SL_pred": 20.0,
+      "critical_SL_pred_censored": 20.0,
+      "abs_error": 2.5,
+      "abs_error_censored": 2.5,
+      "censored": false
+    },
+    {
+      "fuel": "C2H4",
+      "diluent": "CO2",
+      "phi": 1.2,
+      "Le": 0.796,
+      "n": 10,
+      "critical_SL_exp": 17.5,
+      "critical_SL_pred": 17.5,
+      "critical_SL_pred_censored": 17.5,
+      "abs_error": 0.0,
+      "abs_error_censored": 0.0,
+      "censored": false
+    },
+    {
+      "fuel": "C2H4",
+      "diluent": "N2",
+      "phi": 0.8,
+      "Le": 1.343,
+      "n": 10,
+      "critical_SL_exp": 37.5,
+      "critical_SL_pred": 35.0,
+      "critical_SL_pred_censored": 35.0,
+      "abs_error": 2.5,
+      "abs_error_censored": 2.5,
+      "censored": false
+    },
+    {
+      "fuel": "C2H4",
+      "diluent": "N2",
+      "phi": 1.2,
+      "Le": 1.061,
+      "n": 16,
+      "critical_SL_exp": 30.0,
+      "critical_SL_pred": 32.5,
+      "critical_SL_pred_censored": 32.5,
+      "abs_error": 2.5,
+      "abs_error_censored": 2.5,
+      "censored": false
+    }
+  ],
+  "test_crit_SL_MAE": 1.875,
+  "task_C_test": {
+    "accuracy": 0.9318181818181818,
+    "macro_f1": 0.9288409703504044,
+    "f1_positive": 0.9142857142857143
+  }
+}

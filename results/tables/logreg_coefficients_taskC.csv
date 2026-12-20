@@ -1,0 +1,10 @@
+class,feature,coefficient
+P(regime >= V),SL,0.1603014199903869
+P(regime >= V),Le,-0.0958517805154484
+P(regime >= V),beta,0.06695161746281253
+P(regime >= V),sigma,0.2188871295714692
+P(regime >= V),phi,0.019643875181093673
+P(regime >= V),is_CO2,0.08113466822748029
+P(regime >= V),log_Fr,0.1847149753021173
+P(regime >= V),beta_Le,-0.10677270986152981
+P(regime >= V),Ma,-0.0506965503646549

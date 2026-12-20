@@ -1,0 +1,4 @@
+stage 1: 322 configs x 7 feature sets (plain)
+  40/322 configs  rows=280  best=0.7710  268s
+  80/322 configs  rows=560  best=0.8642  516s
+  120/322 configs  rows=840  best=0.8642  780s

@@ -1,0 +1,14 @@
+{
+  "A": [
+    "decision_tree",
+    "ordinal"
+  ],
+  "B": [
+    "decision_tree",
+    "plain"
+  ],
+  "C": [
+    "decision_tree",
+    "plain"
+  ]
+}
